@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Plus Rosado Información</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffe6f0, #fff0f5);
+        }
+
+        .container {
+            max-width: 900px;
+            padding: 25px;
+            background: #ffffff;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: #e60073;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e60073;
+            color: #fff;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <main>
+            <h1>Información sobre WhatsApp Plus Rosado</h1>
+
+            <p><a href="https://watspluss.com/whatsapp-plus-rosado/">WhatsApp Plus Rosado</a> es una variante modificada de WhatsApp que destaca por su diseño en tonos rosados y su estilo visual atractivo. Ofrece múltiples opciones de personalización como cambiar temas, iconos y fuentes, además de funciones adicionales como ocultar la última conexión y personalizar completamente la interfaz.</p>
+
+            <p>Además, esta versión permite a los usuarios tener un mayor control sobre su privacidad, incluyendo opciones para ocultar el estado en línea, desactivar los ticks azules y gestionar quién puede ver su actividad. Estas características hacen que muchos usuarios la prefieran frente a la aplicación oficial.</p>
+
+            <p>Sin embargo, es importante tener en cuenta que no es una aplicación oficial de Meta Platforms, lo que puede representar riesgos para la seguridad de los datos del usuario. No existen garantías sobre la protección de la información personal dentro de este tipo de aplicaciones modificadas.</p>
+
+            <p>También existe la posibilidad de que la cuenta sea suspendida por incumplir las políticas de uso de WhatsApp. Esto puede ser un problema importante para quienes dependen de la aplicación como medio principal de comunicación.</p>
+
+            <p>En términos generales, <a href="https://watspluss.com/">Descargar WhatsApp Plus</a>  es una versión modificada que busca ampliar las funciones de la aplicación original, ofreciendo herramientas avanzadas de personalización y control. Incluye características como envío de archivos más grandes, temas personalizados y configuraciones adicionales que no están disponibles en la versión oficial.</p>
+
+            <p>No obstante, el uso de estas aplicaciones implica ciertos riesgos, como la posible exposición a malware o fallos de seguridad. Además, al no contar con soporte oficial ni actualizaciones constantes, su rendimiento puede verse afectado con el tiempo.</p>
+
+            <p>En conclusión, WhatsApp Plus Rosado puede resultar atractivo por su diseño y <a href="https://whatzplus.github.io/WhatsplusApp/">funcionalidades</a>, pero es fundamental evaluar cuidadosamente sus ventajas y desventajas antes de decidir instalarlo en tu dispositivo.</p>
+        </main>
+
+        <footer>
+            <p>Contáctanos: whatzplus@gmail.com</p>
+        </footer>
+    </div>
+</body>
+</html>
